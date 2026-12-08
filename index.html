@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Leaf Cafe</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Internal CSS -->
+  <style>
+    .tagline {
+      background-color: #d8f3dc;
+      color: #1b4332;
+      padding: 6px 14px;
+      border-radius: 20px;
+      display: inline-block;
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>Green<span>Leaf</span></h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="box">
+      <span class="tagline">100% Organic &amp; Fresh</span>
+      <h1>Welcome to Green Leaf Cafe</h1>
+      <p>Healthy bites, organic beverages, and a relaxing green vibe.</p>
+      <button id="msgBtn">Show Today's Special</button>
+      <p id="offerText"></p>
+    </section>
+
+    <section id="menu" class="box">
+      <h2>Popular Items</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Avocado Toast</h3>
+          <p>Freshly smashed avocado on whole grain sourdough toast.</p>
+        </div>
+        <div class="card">
+          <h3>Green Matcha Latte</h3>
+          <p>Premium Japanese matcha brewed with steamed oat milk.</p>
+        </div>
+        <div class="card">
+          <h3>Garden Salad</h3>
+          <p>Crispy greens, cherry tomatoes, cucumbers, and lemon dressing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="box">
+      <h2>About Us</h2>
+      <p>We serve wholesome, fresh food sourced directly from local organic farms to promote healthy living.</p>
+    </section>
+
+    <section id="contact" class="box">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" placeholder="Your name"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" placeholder="you@example.com"><br><br>
+
+        <label for="note">Message:</label><br>
+        <textarea id="note" rows="3" placeholder="Write your message..."></textarea><br><br>
+
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="formResult"></p>
+    </section>
+  </main>
+
+  <footer>
+    <!-- Inline CSS -->
+    <p style="color: #b7e4c7; font-size: 14px;">2026 Green Leaf Cafe | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
